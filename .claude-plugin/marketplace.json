@@ -1,0 +1,5 @@
+{
+  "name": "claude-christmas-theme",
+  "owner": { "name": "hvuongdl" },
+  "plugins": [{ "name": "christmas", "source": "./" }]
+}
