@@ -11,16 +11,11 @@ Theme chỉ hiển thị trong ứng dụng Claude Desktop (và mobile); termina
 
 ## Cài đặt
 
-Trong một phiên Claude Code ở terminal:
+Trong terminal (PowerShell, cmd, bash…):
 
 ```
-/plugin install christmas --marketplace hvuongdl/claude-christmas-theme
-```
-
-Hoặc chạy thẳng trong terminal:
-
-```
-claude plugin install christmas --marketplace hvuongdl/claude-christmas-theme
+claude plugin marketplace add hvuongdl/claude-christmas-theme
+claude plugin install christmas@claude-christmas-theme
 ```
 
 Trong Claude Desktop, nơi `/plugin` không chạy: bấm **+** cạnh ô chat → **Plugins** → **Add marketplace** với `hvuongdl/claude-christmas-theme` → **Add plugin**.
